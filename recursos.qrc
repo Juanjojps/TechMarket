@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/icons">
+        <!-- Archivos de iconos dentro de la carpeta icons/ -->
+        <file>icons/Peppa.png</file>
+        <file>icons/paco.png</file>
+    </qresource>
+</RCC>
